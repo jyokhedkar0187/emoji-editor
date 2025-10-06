@@ -1,0 +1,111 @@
+.header{
+  text-align: center;
+  color:purple;
+}
+.header-highlight{
+  color:rgb(245, 16, 16)
+}
+.app-description{
+  text-align: center;
+  color:gray;
+}
+.emoji-container{
+  background-color: tomato;
+  width:200px;
+  height:200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  border-radius: 20px;
+  border:1px solid blue;
+  box-shadow: 0 4px 6px black;
+}
+.emoji-picker{
+  width: fit-content;
+  border: 1px solid black;
+  padding: 10px 5px;
+  border-radius: 10px;
+  background-color: aliceblue;
+  position: absolute;
+  top: 100px;
+  display:flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+.color-picker{
+   width: fit-content;
+  border: 1px solid black;
+  padding: 10px 5px;
+  border-radius: 10px;
+  background-color: aliceblue;
+  position: absolute;
+  top: 100px;
+  right: 0;
+  display:flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.emoji-option{
+  font-size:14px;
+  background-color: rgb(225, 211, 211);
+  padding:5px 10px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor:pointer;
+  border:1px solid transparent;
+}
+.emoji-option:hover{
+  border: 1px solid blue;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.slider-container{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+
+
+}
+.angle-container{
+  display: flex;
+  justify-content: center;
+}
+.rotate-image{
+  height: 40px;
+  margin-top:20px;
+  cursor: pointer;
+}
+
+
+
+
+.min-h-screen{
+  min-height: 100vh;
+}
+.w-full{
+  width: 100%;
+
+}
+.relative{
+  position: relative;
+}
+.absolute{
+  position:absolute;
+}
+
+.inset-0{
+  top:0;
+  right:0;
+  bottom:0;
+  left:0;
+}
+.z-0{
+  z-index: 10;
+}
+
+
+
+
